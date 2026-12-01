@@ -1,5 +1,3 @@
-**Idiomas:** [Português](README.pt.md)
-
 [![arckhe-documentosmarcas — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-documentosmarcas/)
 
 # Claude Code Skills Collection
