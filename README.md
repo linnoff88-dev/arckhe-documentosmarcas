@@ -1,3 +1,5 @@
+[![arckhe-documentosmarcas — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-documentosmarcas/)
+
 # Claude Code Skills Collection
 
 > **Transform documents into professionally-styled masterpieces with world-class brand aesthetics**
@@ -208,28 +210,28 @@ See [docs/MCP-SERVERS.md](docs/MCP-SERVERS.md) for complete MCP configuration gu
 
 ```
 claude-code-skills/
-â”œâ”€â”€ .claude/
-â”‚   â”œâ”€â”€ skills/
-â”‚   â”‚   â”œâ”€â”€ document-polisher/     # Main document styling skill
-â”‚   â”‚   â”‚   â”œâ”€â”€ SKILL.md           # Skill instructions
-â”‚   â”‚   â”‚   â”œâ”€â”€ brands/            # Brand reference files
-â”‚   â”‚   â”‚   â”œâ”€â”€ scripts/           # Python scripts
-â”‚   â”‚   â”‚   â””â”€â”€ templates/         # Brand configuration JSON
-â”‚   â”‚   â”œâ”€â”€ docx/                  # Word document skill
-â”‚   â”‚   â”œâ”€â”€ pdf/                   # PDF manipulation skill
-â”‚   â”‚   â”œâ”€â”€ xlsx/                  # Spreadsheet skill
-â”‚   â”‚   â””â”€â”€ pptx/                  # PowerPoint skill
-â”‚   â””â”€â”€ settings.example.json      # Example permissions
-â”œâ”€â”€ docs/
-â”‚   â”œâ”€â”€ SETUP.md                   # Detailed setup guide
-â”‚   â”œâ”€â”€ MCP-SERVERS.md             # MCP server configuration
-â”‚   â””â”€â”€ TROUBLESHOOTING.md         # Common issues & solutions
-â”œâ”€â”€ examples/
-â”‚   â””â”€â”€ scripts/
-â”‚       â””â”€â”€ create_demo_docs.py    # Generate demo documents
-â”œâ”€â”€ .gitignore
-â”œâ”€â”€ LICENSE
-â””â”€â”€ README.md
+├── .claude/
+│   ├── skills/
+│   │   ├── document-polisher/     # Main document styling skill
+│   │   │   ├── SKILL.md           # Skill instructions
+│   │   │   ├── brands/            # Brand reference files
+│   │   │   ├── scripts/           # Python scripts
+│   │   │   └── templates/         # Brand configuration JSON
+│   │   ├── docx/                  # Word document skill
+│   │   ├── pdf/                   # PDF manipulation skill
+│   │   ├── xlsx/                  # Spreadsheet skill
+│   │   └── pptx/                  # PowerPoint skill
+│   └── settings.example.json      # Example permissions
+├── docs/
+│   ├── SETUP.md                   # Detailed setup guide
+│   ├── MCP-SERVERS.md             # MCP server configuration
+│   └── TROUBLESHOOTING.md         # Common issues & solutions
+├── examples/
+│   └── scripts/
+│       └── create_demo_docs.py    # Generate demo documents
+├── .gitignore
+├── LICENSE
+└── README.md
 ```
 
 ---
@@ -352,7 +354,3 @@ MIT License - see [LICENSE](LICENSE) for details.
 ---
 
 Made with AI assistance
-
----
-
-Projeto adaptado da comunidade ARCKHÉ TDS - ARCKHÉe
